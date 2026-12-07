@@ -1,6 +1,6 @@
 # Rotating-the-Gaming-Object
-# Name : SHAABIN R S
-# Register Number : 21222430259
+# Name : ABHINAV GURU R
+# Register Number : 212225040009
 
 ## Aim:
 To develop a 3D application for rotating the gaming objects in unity.
